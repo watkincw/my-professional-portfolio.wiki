@@ -1,1 +1,1 @@
-
+To check out the plans for how the website will turn out, check out the different pages on the right hand side of the screen!
