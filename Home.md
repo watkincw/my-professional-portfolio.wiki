@@ -1,4 +1,3 @@
-Welcome to the my-professional-portfolio wiki!
 ## MAIN TEXT MOCK-UP:
 
 1. CORE components:
