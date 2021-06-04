@@ -26,7 +26,8 @@
     1. Images link to CLICKED project
 
 ### 'Footer'/'Contact Me':
-1. Name: Links to 'top of current page' when CLICKED
+1. Name: Links to 'top of current page' when CLICKED(?)
 1. Email 
 1. Phone Number(?)
 1. LinkdIn Page
+1. Located in: Milwaukee, WI
